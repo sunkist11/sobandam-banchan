@@ -1,0 +1,58 @@
+@import "tailwindcss";
+@import "swiper/css";
+@import "swiper/css/effect-fade";
+
+@theme {
+  --color-primary: #A4472B;
+  --color-primary-dark: #7A3320;
+  --color-cream: #FBF6EE;
+  --color-sage: #EEF1E8;
+  --color-sage-deep: #4E6B4A;
+  --color-mustard: #E3A72F;
+  --color-mustard-deep: #9E6E0E;
+  --color-peach: #FFE6D3;
+  --color-ink: #2B2622;
+  --color-muted: #6B625B;
+  --color-line: #E8E1D7;
+  --color-frozen: #2B7BB9;
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-serif: "Gowun Batang", Georgia, serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: var(--color-ink);
+    background-color: #ffffff;
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    -webkit-font-smoothing: antialiased;
+    word-break: keep-all;
+  }
+
+  button,
+  a {
+    cursor: pointer;
+  }
+}
+
+.font-serif-kr {
+  font-family: "Gowun Batang", Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
